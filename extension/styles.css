@@ -1,0 +1,177 @@
+body {
+    width: 500px;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.container {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 0;
+    text-align: center;
+}
+
+h3 {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.stats-section {
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.stats {
+    font-size: 14px;
+    padding: 5px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+    border-radius: 5px;
+}
+
+.tab-btn:hover {
+    background: #f0f0f0;
+}
+
+.tab-btn.active {
+    background: #667eea;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.users-list, .notes-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.user-item, .note-item {
+    background: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border-left: 4px solid #667eea;
+}
+
+.user-item strong, .note-item strong {
+    display: block;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.user-item small, .note-item small {
+    color: #666;
+    font-size: 12px;
+}
+
+.note-item p {
+    margin: 8px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.delete-btn, .edit-btn {
+    padding: 5px 10px;
+    margin-top: 8px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #ff4757;
+    color: white;
+}
+
+.edit-btn {
+    background: #23d5ab;
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button[type="submit"] {
+    background: #667eea;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #764ba2;
+    transform: translateY(-2px);
+}
+
+.loading {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+.error {
+    color: #ff4757;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>MySQL Database Manager</title>
+</head>
+<body>
+    <div class="container">
+        <h2>📊 Database Manager</h2>
+        
+        <div class="stats-section">
+            <h3>Statistics</h3>
+            <div id="stats" class="stats">
+                <p>Loading...</p>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="users">Users</button>
+            <button class="tab-btn" data-tab="notes">Notes</button>
+            <button class="tab-btn" data-tab="add">+ Add</button>
+        </div>
+
+        <div id="users-tab" class="tab-content active">
+            <div class="users-list" id="users-list">
+                <p>Loading users...</p>
+            </div>
+        </div>
+
+        <div id="notes-tab" class="tab-content">
+            <div class="notes-list" id="notes-list">
+                <p>Loading notes...</p>
+            </div>
+        </div>
+
+        <div id="add-tab" class="tab-content">
+            <h3>Add New User</h3>
+            <form id="add-user-form">
+                <input type="text" id="user-name" placeholder="Name" required>
+                <input type="email" id="user-email" placeholder="Email" required>
+                <button type="submit">Add User</button>
+            </form>
+
+            <h3>Add New Note</h3>
+            <form id="add-note-form">
+                <select id="note-user-id" required>
+                    <option value="">Select User</option>
+                </select>
+                <input type="text" id="note-title" placeholder="Title" required>
+                <textarea id="note-content" placeholder="Content"></textarea>
+                <button type="submit">Add Note</button>
+            </form>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
